@@ -14,7 +14,7 @@
 </a>
 <a href="https://github.com/AshAryan12104" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="AshAryan12104" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/aryannn16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aryannn16" height="30" width="40" /></a>
-<a href="https://kaggle.com/aryannn@16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="aryannn@16" height="30" width="40" /></a>
+<a href="https://kaggle.com/aryannn16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="aryannn@16" height="30" width="40" /></a>
 <a href="https://twitter.com/aryannnn_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="aryannnn_16" height="30" width="40" /></a>
 <a href="https://leetcode.com/aryannn_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aryannn_16" height="30" width="40" /></a>
 </p>
