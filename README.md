@@ -1,7 +1,11 @@
+
 # About Me:
 <h1 align="center">Hi 👋, I'm Aryan</h1>
-<h3 align="center">Machine Learning Enthusiast • Backend Developer • B.Tech IT Student</h3>
+<h3 align="center">Machine Learning Enthusiast • Backend Developer • Engineering UnderGrad</h3>
 
+<p align="center">
+  <img src="./coding.png" width="700" />
+</p>
 
 
 <h3 align="left">Connect with me:</h3>
